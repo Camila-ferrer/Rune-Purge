@@ -9,7 +9,7 @@ justify-content:center;
 align-items:center;
 font-family:'Press Start 2P', cursive;
 color:#e6e6e6;
-cursor: url("./imagenes/puntero_48.png") 6 6, auto;
+cursor: url("./Imagenes/") 6 6, auto;
 }
 
 /* contenedor  */
@@ -106,7 +106,7 @@ margin-bottom:50px;
 /* boton START */
 
 #startboton{
-  background-image: url("./imagenes/boton_start.png");
+  background-image: url("./Imagenes/boton_start.png");
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
@@ -127,16 +127,16 @@ margin-bottom:50px;
 }
 
 .boton-play {
-  background-image: url("./imagenes/boton_play.png");
+  background-image: url("./Imagenes/boton_play.png");
 }
 
 .boton-start {
-  background-image: url("./imagenes/boton_start.png");
+  background-image: url("./Imagenes/boton_start.png");
 }
 
 /* boton PLAY/PAUSE */
 #playBoton {
-  background-image: url("./imagenes/boton_play.png");
+  background-image: url("./Imagenes/boton_play.png");
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;

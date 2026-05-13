@@ -24,8 +24,8 @@ let contenedorRunas = document.getElementById("runasContainer");
 let imgPlay = "Imagenes/BotonPlay.png";
 let imgPause = "Imagenes/BotonPause.png";
 
-let sonidoAcierto = new Audio("sonidos/acierto.mp3");
-let sonidoFallo = new Audio("sonidos/fallo.mp3");
+let sonidoAcierto = new Audio("Sonidos/acierto.mp3");
+let sonidoFallo = new Audio("Sonidos/fallo.mp3");
 
 
 // ========================================
