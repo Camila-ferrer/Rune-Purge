@@ -33,16 +33,16 @@ let sonidoFallo = new Audio("Sonidos/fallo.mp3");
 // ========================================
 
 let runas = [
-    "Imagenes/Runas-magenta/Runa-1.png",
-    "Imagenes/Runas-magenta/Runa-2.png",
-    "Imagenes/Runas-magenta/Runa-3.png",
-    "Imagenes/Runas-magenta/Runa-4.png",
-    "Imagenes/Runas-magenta/Runa-5.png",
-    "Imagenes/Runas-magenta/Runa-6.png",
-    "Imagenes/Runas-magenta/Runa-7.png",
-    "Imagenes/Runas-magenta/Runa-8.png",
-    "Imagenes/Runas-magenta/Runa-9.png",
-    "Imagenes/Runas-magenta/Runa-10.png",
+    "Imagenes/runas-magenta/Runa-1.png",
+    "Imagenes/runas-magenta/Runa-2.png",
+    "Imagenes/runas-magenta/Runa-3.png",
+    "Imagenes/runas-magenta/Runa-4.png",
+    "Imagenes/runas-magenta/Runa-5.png",
+    "Imagenes/runas-magenta/Runa-6.png",
+    "Imagenes/runas-magenta/Runa-7.png",
+    "Imagenes/runas-magenta/Runa-8.png",
+    "Imagenes/runas-magenta/Runa-9.png",
+    "Imagenes/runas-magenta/Runa-10.png",
 ];
 
 let runaObjetivo = "";
