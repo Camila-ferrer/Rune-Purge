@@ -109,19 +109,19 @@ botonPlay.addEventListener("click", function () {
     contenedorRunas.style.opacity = "1";
     cambiarFondo.style.transform = "scale(1)";
 
-    botonPlay.style.backgroundImage = "url('./imagenes/boton_play.png')";
+    botonPlay.style.backgroundImage = "url('./Imagenes/boton_play.png')";
     descrption.style.display = "none";
 
     if (!juegoActivo) {
 
         // Reset visual
-        cambiarFondo.style.backgroundImage = "url('./imagenes/background_1.png')";
+        cambiarFondo.style.backgroundImage = "url('./Imagenes/background_1.png')";
         contenedorRunas.style.opacity = "1";
         cambiarFondo.style.transform = "scale(1)";
         cambiarFondo.style.filter = "brightness(1)";
 
         juegoActivo = true;
-        botonPlay.style.backgroundImage = "url('./imagenes/boton_pause.png')";
+        botonPlay.style.backgroundImage = "url('./Imagenes/boton_pause.png')";
 
         generarRunas();
 
@@ -155,7 +155,7 @@ botonPlay.addEventListener("click", function () {
         // PAUSA
         juegoActivo = false;
         botonPlay.style.backgroundImage = `url(${imgPlay})`;
-        botonPlay.style.backgroundImage = "url('./imagenes/boton_pause.png')";
+        botonPlay.style.backgroundImage = "url('./Imagenes/boton_pause.png')";
         clearInterval(intervalo);
     }
 });
@@ -326,7 +326,7 @@ function terminarJuego() {
         cambiarFondo.style.transform = "scale(1)";
     }, 200);
 
-    cambiarFondo.style.backgroundImage = "url('./imagenes/background_prueba.png')";
+    cambiarFondo.style.backgroundImage = "url('./Imagenes/background_prueba.png')";
 
     contenedorRunas.innerHTML = "";
 
@@ -334,7 +334,7 @@ function terminarJuego() {
     botonPlay.style.left = "50%";
     botonPlay.style.top = "85%";
     botonPlay.style.transform = "translate(-50%, -50%)";
-    botonPlay.style.backgroundImage = "url('./imagenes/boton_start.png')";
+    botonPlay.style.backgroundImage = "url('./Imagenes/boton_start.png')";
 
     descrption.style.display = "block";
 
