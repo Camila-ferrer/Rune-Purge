@@ -42,6 +42,6 @@ la estructura del código
 y la experiencia del usuario
 Además de reforzar la importancia de encontrar un equilibrio entre lo visual y lo funcional.
 
-🎮 DEMO ---> https://camila-ferrer.github.io/RunePurge/
+🎮 DEMO ---> https://camila-ferrer.github.io/Rune-Purge/
 📬 Comentarios
 Estoy abierto a sugerencias y comentarios para seguir mejorando 🙌
