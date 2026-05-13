@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rune Purge</title>
+    <link rel="icon" href="./imagenes/icono.png" type="image/png">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- fuente pixel -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"> 
+  
+  </head>
+
+  <body style="background-image: url('Imagenes/background_prueba_1.png'); background-size: cover;">
+
+    <div class="game-container">
+
+      <header class="header">
+        <img src="./imagenes/rune_purge_titulo.png" class="title">
+      </header>
+
+      <div class="game-stats">
+
+        <div class="stat-box">
+          <p>OBJECTIVE</p>
+          <span id="objective"></span>
+        </div>
+
+        <div class="stat-box">
+          <p>TIME</p>
+          <span id="time">00:00</span>
+        </div>
+
+        <div class="stat-box">
+          <p>SCORE</p>
+          <span id="score">0</span>
+        </div>
+
+      </div>
+      <div id="fondoDeJuego"> <!-- ID de prueba para background-->
+        <main class="game-area" id="gameArea">
+          <div id="runasContainer"></div>
+          <div class="description" id="Description">
+            <p>
+              Ancient seals are breaking.<br>Only your focus can hold the corruption.<br>
+              Quickly purge the marked runes before reality collapses.
+            </p>
+          </div>
+        
+          <button id="startboton"></button>
+          <button id="playBoton" class="boton-play" style="display: none;"></button>
+
+        </main>
+      </div>
+
+      <footer class="footer">
+        <p>Rune Purge — Dark Fantasy Web Game / © 2026 Camila Giordano</p>
+      </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+
+  </body>
+</html>
